@@ -1,5 +1,6 @@
 android.app.action.ADD_DEVICE_ADMIN
 android.app.action.MANAGED_PROFILE_PROVISIONED
+android.app.action.PROVISIONING_SUCCESSFUL
 android.app.action.PROVISION_MANAGED_DEVICE
 android.app.action.PROVISION_MANAGED_PROFILE
 android.app.action.SET_NEW_PARENT_PROFILE_PASSWORD
