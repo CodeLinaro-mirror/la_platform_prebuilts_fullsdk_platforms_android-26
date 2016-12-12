@@ -1,6 +1,7 @@
 android.intent.action.RESPOND_VIA_MESSAGE
 android.intent.action.TTS_SERVICE
 android.media.browse.MediaBrowserService
+android.net.action.RECOMMEND_NETWORKS
 android.nfc.cardemulation.action.HOST_APDU_SERVICE
 android.nfc.cardemulation.action.HOST_NFCF_SERVICE
 android.nfc.cardemulation.action.OFF_HOST_APDU_SERVICE
