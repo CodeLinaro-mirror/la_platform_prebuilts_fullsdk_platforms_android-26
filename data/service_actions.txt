@@ -20,4 +20,5 @@ android.speech.RecognitionService
 android.telecom.CallScreeningService
 android.telecom.ConnectionService
 android.telecom.InCallService
+android.telephony.VisualVoicemailService
 android.view.InputMethod

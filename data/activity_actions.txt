@@ -143,6 +143,7 @@ android.settings.WEBVIEW_SETTINGS
 android.settings.WIFI_IP_SETTINGS
 android.settings.WIFI_SETTINGS
 android.settings.WIRELESS_SETTINGS
+android.settings.ZEN_MODE_PRIORITY_SETTINGS
 android.settings.action.MANAGE_OVERLAY_PERMISSION
 android.settings.action.MANAGE_WRITE_SETTINGS
 android.speech.tts.engine.CHECK_TTS_DATA
