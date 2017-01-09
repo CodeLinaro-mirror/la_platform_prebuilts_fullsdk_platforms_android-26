@@ -124,6 +124,8 @@ parcelable android.service.notification.SnoozeCriterion;
 parcelable android.service.notification.StatusBarNotification;
 parcelable android.service.chooser.ChooserTarget;
 parcelable android.speech.tts.Voice;
+parcelable android.app.usage.StorageStats;
+parcelable android.app.usage.StorageSummary;
 parcelable android.app.usage.UsageEvents;
 parcelable android.app.Notification;
 parcelable android.app.NotificationManager.Policy;
