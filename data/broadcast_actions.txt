@@ -2,6 +2,7 @@ android.app.action.ACTION_PASSWORD_CHANGED
 android.app.action.ACTION_PASSWORD_EXPIRING
 android.app.action.ACTION_PASSWORD_FAILED
 android.app.action.ACTION_PASSWORD_SUCCEEDED
+android.app.action.APPLICATION_DELEGATION_SCOPES_CHANGED
 android.app.action.DEVICE_ADMIN_DISABLED
 android.app.action.DEVICE_ADMIN_DISABLE_REQUESTED
 android.app.action.DEVICE_ADMIN_ENABLED
