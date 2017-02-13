@@ -57,6 +57,7 @@ android.hardware.type.watch
 android.hardware.usb.accessory
 android.hardware.usb.host
 android.hardware.vr.high_performance
+android.hardware.vulkan.compute
 android.hardware.vulkan.level
 android.hardware.vulkan.version
 android.hardware.wifi
