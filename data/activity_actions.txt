@@ -20,6 +20,7 @@ android.intent.action.ATTACH_DATA
 android.intent.action.BUG_REPORT
 android.intent.action.CALL
 android.intent.action.CALL_BUTTON
+android.intent.action.CARRIER_SETUP
 android.intent.action.CHOOSER
 android.intent.action.CLEAR_PACKAGE
 android.intent.action.CREATE_DOCUMENT
