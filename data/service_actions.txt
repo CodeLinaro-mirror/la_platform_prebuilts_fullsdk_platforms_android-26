@@ -5,7 +5,7 @@ android.net.action.RECOMMEND_NETWORKS
 android.nfc.cardemulation.action.HOST_APDU_SERVICE
 android.nfc.cardemulation.action.HOST_NFCF_SERVICE
 android.nfc.cardemulation.action.OFF_HOST_APDU_SERVICE
-android.service.autofill.AutoFillService
+android.service.autofill.AutofillService
 android.service.carrier.CarrierMessagingService
 android.service.chooser.ChooserTargetService
 android.service.dreams.DreamService
