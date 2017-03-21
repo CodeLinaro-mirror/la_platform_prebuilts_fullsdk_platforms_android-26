@@ -6,6 +6,9 @@ android.app.action.PROVISION_MANAGED_PROFILE
 android.app.action.SET_NEW_PARENT_PROFILE_PASSWORD
 android.app.action.SET_NEW_PASSWORD
 android.app.action.START_ENCRYPTION
+android.appwidget.action.APPWIDGET_BIND
+android.appwidget.action.APPWIDGET_CONFIGURE
+android.appwidget.action.APPWIDGET_PICK
 android.bluetooth.adapter.action.REQUEST_DISCOVERABLE
 android.bluetooth.adapter.action.REQUEST_ENABLE
 android.content.pm.action.CONFIRM_PIN_APPWIDGET

@@ -1,3 +1,4 @@
+android.accounts.LOGIN_ACCOUNTS_CHANGED
 android.app.action.ACTION_PASSWORD_CHANGED
 android.app.action.ACTION_PASSWORD_EXPIRING
 android.app.action.ACTION_PASSWORD_FAILED
@@ -15,6 +16,13 @@ android.app.action.NOTIFICATION_POLICY_ACCESS_GRANTED_CHANGED
 android.app.action.NOTIFICATION_POLICY_CHANGED
 android.app.action.PROFILE_PROVISIONING_COMPLETE
 android.app.action.SYSTEM_UPDATE_POLICY_CHANGED
+android.appwidget.action.APPWIDGET_DELETED
+android.appwidget.action.APPWIDGET_DISABLED
+android.appwidget.action.APPWIDGET_ENABLED
+android.appwidget.action.APPWIDGET_HOST_RESTORED
+android.appwidget.action.APPWIDGET_RESTORED
+android.appwidget.action.APPWIDGET_UPDATE
+android.appwidget.action.APPWIDGET_UPDATE_OPTIONS
 android.bluetooth.a2dp.profile.action.CONNECTION_STATE_CHANGED
 android.bluetooth.a2dp.profile.action.PLAYING_STATE_CHANGED
 android.bluetooth.adapter.action.CONNECTION_STATE_CHANGED
