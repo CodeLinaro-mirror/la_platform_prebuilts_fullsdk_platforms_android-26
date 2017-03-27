@@ -66,6 +66,7 @@ android.hardware.wifi.aware
 android.hardware.wifi.direct
 android.software.app_widgets
 android.software.backup
+android.software.companion_device_setup
 android.software.connectionservice
 android.software.device_admin
 android.software.freeform_window_management
