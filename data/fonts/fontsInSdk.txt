@@ -67,8 +67,7 @@ NotoSansKannadaUI-Bold.ttf
 NotoSansKannadaUI-Regular.ttf
 NotoSansKayahLi-Regular.ttf
 NotoSansKharoshthi-Regular.ttf
-NotoSansKhmer-Bold.ttf
-NotoSansKhmer-Regular.ttf
+NotoSansKhmer-VF.ttf
 NotoSansKhmerUI-Bold.ttf
 NotoSansKhmerUI-Regular.ttf
 NotoSansLao-Bold.ttf
