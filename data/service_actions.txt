@@ -1,3 +1,4 @@
+android.app.action.DEVICE_ADMIN_SERVICE
 android.intent.action.RESPOND_VIA_MESSAGE
 android.intent.action.TTS_SERVICE
 android.media.browse.MediaBrowserService

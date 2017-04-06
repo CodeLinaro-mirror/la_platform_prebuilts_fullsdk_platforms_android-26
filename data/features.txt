@@ -73,6 +73,7 @@ android.software.freeform_window_management
 android.software.home_screen
 android.software.input_methods
 android.software.leanback
+android.software.leanback_only
 android.software.live_tv
 android.software.live_wallpaper
 android.software.managed_users

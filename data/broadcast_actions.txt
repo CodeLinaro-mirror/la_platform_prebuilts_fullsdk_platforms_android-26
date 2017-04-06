@@ -53,6 +53,8 @@ android.hardware.action.NEW_PICTURE
 android.hardware.action.NEW_VIDEO
 android.hardware.hdmi.action.OSD_MESSAGE
 android.hardware.input.action.QUERY_KEYBOARD_LAYOUTS
+android.intent.action.ACTION_DEFAULT_SMS_SUBSCRIPTION_CHANGED
+android.intent.action.ACTION_DEFAULT_SUBSCRIPTION_CHANGED
 android.intent.action.ACTION_POWER_CONNECTED
 android.intent.action.ACTION_POWER_DISCONNECTED
 android.intent.action.ACTION_SHUTDOWN
