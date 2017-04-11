@@ -13,6 +13,7 @@ android.service.dreams.DreamService
 android.service.notification.ConditionProviderService
 android.service.notification.NotificationAssistantService
 android.service.notification.NotificationListenerService
+android.service.resolver.ResolverRankerService
 android.service.trust.TrustAgentService
 android.service.voice.VoiceInteractionService
 android.service.vr.VrListenerService
