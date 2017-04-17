@@ -12,6 +12,7 @@ NotoNaskhArabic-Bold.ttf
 NotoNaskhArabic-Regular.ttf
 NotoNaskhArabicUI-Bold.ttf
 NotoNaskhArabicUI-Regular.ttf
+NotoSansAdlam-Regular.ttf
 NotoSansArmenian-Bold.ttf
 NotoSansArmenian-Regular.ttf
 NotoSansAvestan-Regular.ttf
