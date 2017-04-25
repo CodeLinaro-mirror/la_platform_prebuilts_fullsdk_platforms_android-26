@@ -109,7 +109,6 @@ android.intent.action.PACKAGES_UNSUSPENDED
 android.intent.action.PACKAGE_ADDED
 android.intent.action.PACKAGE_CHANGED
 android.intent.action.PACKAGE_DATA_CLEARED
-android.intent.action.PACKAGE_FIRST_ADDED
 android.intent.action.PACKAGE_FIRST_LAUNCH
 android.intent.action.PACKAGE_FULLY_REMOVED
 android.intent.action.PACKAGE_INSTALL

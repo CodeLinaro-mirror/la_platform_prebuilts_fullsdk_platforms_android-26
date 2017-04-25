@@ -126,6 +126,7 @@ android.settings.LOCATION_SOURCE_SETTINGS
 android.settings.MANAGE_ALL_APPLICATIONS_SETTINGS
 android.settings.MANAGE_APPLICATIONS_SETTINGS
 android.settings.MANAGE_DEFAULT_APPS_SETTINGS
+android.settings.MANAGE_UNKNOWN_APP_SOURCES
 android.settings.MEMORY_CARD_SETTINGS
 android.settings.NETWORK_OPERATOR_SETTINGS
 android.settings.NFCSHARING_SETTINGS
@@ -155,7 +156,6 @@ android.settings.WIFI_SETTINGS
 android.settings.WIRELESS_SETTINGS
 android.settings.ZEN_MODE_PRIORITY_SETTINGS
 android.settings.action.MANAGE_OVERLAY_PERMISSION
-android.settings.action.MANAGE_UNKNOWN_APP_SOURCES
 android.settings.action.MANAGE_WRITE_SETTINGS
 android.speech.tts.engine.CHECK_TTS_DATA
 android.speech.tts.engine.GET_SAMPLE_TEXT
