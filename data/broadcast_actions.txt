@@ -54,6 +54,10 @@ android.hardware.action.NEW_PICTURE
 android.hardware.action.NEW_VIDEO
 android.hardware.hdmi.action.OSD_MESSAGE
 android.hardware.input.action.QUERY_KEYBOARD_LAYOUTS
+android.hardware.usb.action.USB_ACCESSORY_ATTACHED
+android.hardware.usb.action.USB_ACCESSORY_DETACHED
+android.hardware.usb.action.USB_DEVICE_ATTACHED
+android.hardware.usb.action.USB_DEVICE_DETACHED
 android.intent.action.ACTION_DEFAULT_SMS_SUBSCRIPTION_CHANGED
 android.intent.action.ACTION_DEFAULT_SUBSCRIPTION_CHANGED
 android.intent.action.ACTION_POWER_CONNECTED
@@ -66,6 +70,7 @@ android.intent.action.BATTERY_LOW
 android.intent.action.BATTERY_OKAY
 android.intent.action.BOOT_COMPLETED
 android.intent.action.CAMERA_BUTTON
+android.intent.action.CLOSE_SYSTEM_DIALOGS
 android.intent.action.CONFIGURATION_CHANGED
 android.intent.action.CONTENT_CHANGED
 android.intent.action.DATA_SMS_RECEIVED
@@ -77,6 +82,7 @@ android.intent.action.DOWNLOAD_COMPLETE
 android.intent.action.DOWNLOAD_NOTIFICATION_CLICKED
 android.intent.action.DREAMING_STARTED
 android.intent.action.DREAMING_STOPPED
+android.intent.action.DROPBOX_ENTRY_ADDED
 android.intent.action.EXTERNAL_APPLICATIONS_AVAILABLE
 android.intent.action.EXTERNAL_APPLICATIONS_UNAVAILABLE
 android.intent.action.FETCH_VOICEMAIL
@@ -127,6 +133,8 @@ android.intent.action.TIMEZONE_CHANGED
 android.intent.action.TIME_SET
 android.intent.action.TIME_TICK
 android.intent.action.UID_REMOVED
+android.intent.action.UMS_CONNECTED
+android.intent.action.UMS_DISCONNECTED
 android.intent.action.USER_PRESENT
 android.intent.action.USER_UNLOCKED
 android.intent.action.WALLPAPER_CHANGED
@@ -138,6 +146,10 @@ android.media.VIBRATE_SETTING_CHANGED
 android.media.action.CLOSE_AUDIO_EFFECT_CONTROL_SESSION
 android.media.action.HDMI_AUDIO_PLUG
 android.media.action.OPEN_AUDIO_EFFECT_CONTROL_SESSION
+android.media.tv.action.INITIALIZE_PROGRAMS
+android.media.tv.action.PREVIEW_PROGRAM_ADDED_TO_WATCH_NEXT
+android.media.tv.action.PREVIEW_PROGRAM_BROWSABLE_DISABLED
+android.media.tv.action.WATCH_NEXT_PROGRAM_BROWSABLE_DISABLED
 android.net.conn.BACKGROUND_DATA_SETTING_CHANGED
 android.net.conn.CONNECTIVITY_CHANGE
 android.net.conn.RESTRICT_BACKGROUND_CHANGED
@@ -171,5 +183,9 @@ android.provider.Telephony.WAP_PUSH_RECEIVED
 android.provider.action.DEFAULT_SMS_PACKAGE_CHANGED
 android.provider.action.EXTERNAL_PROVIDER_CHANGE
 android.provider.action.SYNC_VOICEMAIL
+android.security.STORAGE_CHANGED
+android.security.action.KEYCHAIN_CHANGED
+android.security.action.KEY_ACCESS_CHANGED
+android.security.action.TRUST_STORE_CHANGED
 android.speech.tts.TTS_QUEUE_PROCESSING_COMPLETED
 android.speech.tts.engine.TTS_DATA_INSTALLED

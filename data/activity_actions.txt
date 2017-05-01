@@ -34,6 +34,7 @@ android.intent.action.DIAL
 android.intent.action.DISMISS_ALARM
 android.intent.action.EDIT
 android.intent.action.EVENT_REMINDER
+android.intent.action.FACTORY_TEST
 android.intent.action.GET_CONTENT
 android.intent.action.INSERT
 android.intent.action.INSERT_OR_EDIT
@@ -81,6 +82,7 @@ android.media.action.TEXT_OPEN_FROM_SEARCH
 android.media.action.VIDEO_CAMERA
 android.media.action.VIDEO_CAPTURE
 android.media.action.VIDEO_PLAY_FROM_SEARCH
+android.media.tv.action.REQUEST_CHANNEL_BROWSABLE
 android.net.conn.CAPTIVE_PORTAL
 android.net.scoring.CHANGE_ACTIVE
 android.net.scoring.CUSTOM_ENABLE
@@ -91,9 +93,13 @@ android.nfc.action.TAG_DISCOVERED
 android.nfc.action.TECH_DISCOVERED
 android.nfc.cardemulation.action.ACTION_CHANGE_DEFAULT
 android.os.storage.action.MANAGE_STORAGE
+android.provider.MediaStore.RECORD_SOUND
 android.provider.Telephony.ACTION_CHANGE_DEFAULT
+android.provider.action.QUICK_CONTACT
+android.provider.action.VOICE_SEND_MESSAGE_TO_CONTACTS
 android.provider.calendar.action.HANDLE_CUSTOM_EVENT
 android.search.action.SEARCH_SETTINGS
+android.service.wallpaper.CROP_AND_SET_WALLPAPER
 android.settings.ACCESSIBILITY_SETTINGS
 android.settings.ACTION_NOTIFICATION_LISTENER_SETTINGS
 android.settings.ACTION_PRINT_SETTINGS
@@ -137,6 +143,7 @@ android.settings.NOTIFICATION_POLICY_ACCESS_SETTINGS
 android.settings.PRIVACY_SETTINGS
 android.settings.QUICK_LAUNCH_SETTINGS
 android.settings.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS
+android.settings.REQUEST_SET_AUTOFILL_SERVICE
 android.settings.SECURITY_SETTINGS
 android.settings.SETTINGS
 android.settings.SHOW_REGULATORY_INFO
@@ -161,3 +168,4 @@ android.speech.tts.engine.CHECK_TTS_DATA
 android.speech.tts.engine.GET_SAMPLE_TEXT
 android.speech.tts.engine.INSTALL_TTS_DATA
 android.telephony.action.CONFIGURE_VOICEMAIL
+com.android.contacts.action.FILTER_CONTACTS
