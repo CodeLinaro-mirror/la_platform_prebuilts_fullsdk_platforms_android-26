@@ -25,7 +25,6 @@ android.intent.action.CALL
 android.intent.action.CALL_BUTTON
 android.intent.action.CARRIER_SETUP
 android.intent.action.CHOOSER
-android.intent.action.CLEAR_PACKAGE
 android.intent.action.CREATE_DOCUMENT
 android.intent.action.CREATE_LIVE_FOLDER
 android.intent.action.CREATE_SHORTCUT

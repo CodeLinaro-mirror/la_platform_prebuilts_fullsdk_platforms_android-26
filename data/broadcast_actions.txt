@@ -58,8 +58,6 @@ android.hardware.usb.action.USB_ACCESSORY_ATTACHED
 android.hardware.usb.action.USB_ACCESSORY_DETACHED
 android.hardware.usb.action.USB_DEVICE_ATTACHED
 android.hardware.usb.action.USB_DEVICE_DETACHED
-android.intent.action.ACTION_DEFAULT_SMS_SUBSCRIPTION_CHANGED
-android.intent.action.ACTION_DEFAULT_SUBSCRIPTION_CHANGED
 android.intent.action.ACTION_POWER_CONNECTED
 android.intent.action.ACTION_POWER_DISCONNECTED
 android.intent.action.ACTION_SHUTDOWN
@@ -189,3 +187,5 @@ android.security.action.KEY_ACCESS_CHANGED
 android.security.action.TRUST_STORE_CHANGED
 android.speech.tts.TTS_QUEUE_PROCESSING_COMPLETED
 android.speech.tts.engine.TTS_DATA_INSTALLED
+android.telephony.action.DEFAULT_SMS_SUBSCRIPTION_CHANGED
+android.telephony.action.DEFAULT_SUBSCRIPTION_CHANGED
